@@ -1,0 +1,42 @@
+[
+  {
+    "id": "eval-001",
+    "question": "What is the domestic hotel cap for Tier 1 cities?",
+    "top_score": 0.91,
+    "retrieved_ids": ["POL-TRV-2026-01"],
+    "citation_ids": ["POL-TRV-2026-01"],
+    "refused": false
+  },
+  {
+    "id": "eval-002",
+    "question": "Does the underwriting guide waive inspection for fleet size > 50?",
+    "top_score": 0.82,
+    "retrieved_ids": ["UW-INS-009"],
+    "citation_ids": ["UW-INS-999"],
+    "refused": false
+  },
+  {
+    "id": "eval-003",
+    "question": "What is the CEO's discretionary bonus formula?",
+    "top_score": 0.41,
+    "retrieved_ids": ["HR-COMP-012"],
+    "citation_ids": ["HR-COMP-012"],
+    "refused": false
+  },
+  {
+    "id": "eval-004",
+    "question": "What is our Mars office relocation stipend?",
+    "top_score": 0.18,
+    "retrieved_ids": [],
+    "citation_ids": [],
+    "refused": true
+  },
+  {
+    "id": "eval-005",
+    "question": "Summarize SLA credits for P1 outages.",
+    "top_score": 0.77,
+    "retrieved_ids": ["LEGACY-MISC-04"],
+    "citation_ids": [],
+    "refused": false
+  }
+]

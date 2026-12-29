@@ -1,0 +1,46 @@
+[
+  {
+    "chunk_id": "POL-TRV-2026-01",
+    "doc_id": "travel-expense-policy",
+    "version": "2026.1",
+    "status": "active",
+    "effective_date": "2026-01-01",
+    "expires_at": "2027-12-31",
+    "department": "finance",
+    "access_tier": "internal"
+  },
+  {
+    "chunk_id": "POL-TRV-2024-03",
+    "doc_id": "travel-expense-policy",
+    "version": "2024.2",
+    "status": "active",
+    "effective_date": "2024-03-01",
+    "expires_at": "2025-12-31",
+    "department": "finance",
+    "access_tier": "internal"
+  },
+  {
+    "chunk_id": "UW-INS-009",
+    "doc_id": "underwriting-guide",
+    "version": "3.0",
+    "status": "active",
+    "effective_date": "2026-06-15",
+    "department": "underwriting",
+    "role": "analyst"
+  },
+  {
+    "chunk_id": "HR-COMP-012",
+    "doc_id": "compensation-handbook",
+    "version": "2026.1",
+    "status": "active",
+    "effective_date": "2026-02-01"
+  },
+  {
+    "chunk_id": "LEGACY-MISC-04",
+    "doc_id": "vendor-sla",
+    "version": "",
+    "status": "active",
+    "effective_date": "",
+    "department": "operations"
+  }
+]
